@@ -2,8 +2,8 @@ name: Supabase Keep-Alive
 
 on:
   schedule:
-    # Runs every Monday and Thursday at noon UTC
-    - cron: "0 12 * * 1,4"
+    # Runs every 6 hours (4 times a day)
+    - cron: "0 */6 * * *"
   workflow_dispatch:
 
 jobs:
